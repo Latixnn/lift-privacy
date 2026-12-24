@@ -105,7 +105,8 @@ needs: when the rep count you typed disagrees with the measured
 count, or when the recording could not be measured at all (for
 example, nobody was in frame). This rule only applies if you turned
 on "Help improve rep counting" in Help & settings. It is off by
-default; while it is off, nothing is ever kept, disagreement or not.
+default; while it is off, no analyzed video is ever kept,
+disagreement or not.
 
 A kept video shows you, including your face if it was in frame. It
 is viewed only by the developer, on the developer's own computer, to
