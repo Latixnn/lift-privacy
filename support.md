@@ -59,12 +59,13 @@ details and how to request deletion.
 
 Caliper measures movement from video using pose tracking. An
 exercise is compared with your personal range only after its
-measurement has been validated on filmed sets that were not used to
-tune it: at least 100 honest reps held out from development with no
-false flags, plus deliberately shortened reps that the measurement
-caught. Four exercises have passed that bar so far: squat, leg
-extension, shoulder press and pec deck. The others are measured and
-shown, but not compared, until they pass the same test. Caliper
+measurement has been tested on filmed sets that were not used to set
+its limits. Four exercises have been through that test so far: squat,
+leg extension, shoulder press and pec deck. No normal rep was wrongly
+flagged in 97, 132, 108 and 106 reps, and the deliberately shortened
+reps were caught. Nearly all of those reps are the developer's own.
+The other exercises are measured and shown, but not compared, until
+they go through the same test. Caliper
 does not assess your technique and does not give personal training
 advice. Each exercise has short general cues you can open before you
 film, and results compare you with your own earlier sets, nothing
