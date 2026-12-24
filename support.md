@@ -47,10 +47,12 @@ try again later.
 analyses per phone. It is a rolling 24-hour window, so the limit
 clears 24 hours after the earliest analysis that counted toward it.
 
-**Deleting your data.** Videos stay on your phone and are removed
-from the server after analysis. See the
+**Deleting your data.** Videos stay on your phone unless you send
+one. A video sent for analysis or range setup is removed from the
+server afterward in almost every case. A video attached to feedback
+is kept up to 90 days. See the
 [privacy policy](https://latixnn.github.io/lift-privacy/) for the
-one exception and how to request deletion.
+details and how to request deletion.
 
 ## How Caliper is validated
 
