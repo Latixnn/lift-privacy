@@ -22,8 +22,9 @@ screen shows for that exercise, and film the set again.
 exercises, Caliper learns your range from your first two analyzed
 sets. Those first results show measurements only and say so. From
 the third analyzed set, each rep shows Reached your range, Near
-boundary, or Below your range. Other exercises show rep counts and
-angles with no comparison; the Record screen marks which are which.
+boundary, or Below your range. Other exercises are counted and
+measured without that comparison; the Record screen marks which are
+which.
 
 **A rep says "Below your range" and I think it was fine.** Open the
 result and tap "Watch set video" to see the set. The usual causes
@@ -65,8 +66,8 @@ caught. Four exercises have passed that bar so far: squat, leg
 extension, shoulder press and pec deck. The others are measured and
 shown, but not compared, until they pass the same test. Caliper
 does not assess your technique and does not give personal training
-advice. Each exercise shows a short general how-to before you film,
-and results compare you with your own earlier sets, nothing else. It is not a
-medical device and nothing in it is medical advice; the programs and
-the add-weight suggestion are a training log, not a judgment about
-your health.
+advice. Each exercise has short general cues you can open before you
+film, and results compare you with your own earlier sets, nothing
+else. It is not a medical device and nothing in it is medical advice;
+the programs and the add-weight suggestion are a training log, not a
+judgment about your health.
