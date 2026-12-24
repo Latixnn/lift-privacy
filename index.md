@@ -2,7 +2,7 @@
 
 ## Privacy and video policy
 
-Last updated: November 13, 2026.
+Last updated: December 23, 2026.
 
 Caliper is a training app that films your sets and measures your
 reps. This page says exactly what data exists, where it lives, and
@@ -20,10 +20,12 @@ the bottom. We call that person "the developer" below.
 - Your videos live on your phone. Recording happens in the app, the
   files stay in the app's storage, and the only way a video is ever
   deleted is you deleting it.
-- A video leaves your phone only when you choose Analyze on a set or
-  run the range setup. The server measures it, sends the results back
-  to your phone, and deletes the video after analysis in almost every
-  case. The narrow exception is described below.
+- A video leaves your phone only when you choose Analyze on a set,
+  run the range setup, or attach a set video to feedback. For Analyze
+  and the range setup, the server measures the video, sends the
+  results back to your phone, and deletes the video after analysis in
+  almost every case. The narrow exception is described below. A video
+  attached to feedback is kept up to 90 days.
 - No accounts. There is no sign-up, no profile, and no advertising
   or analytics SDKs in the app.
 - We never sell your videos or results, and we never share or show
