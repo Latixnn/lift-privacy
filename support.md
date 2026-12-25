@@ -62,7 +62,7 @@ exercise is compared with your personal range only after its
 measurement has been tested on filmed sets that were not used to set
 its limits. Four exercises have been through that test so far: squat,
 leg extension, shoulder press and pec deck. No normal rep was wrongly
-flagged in 97, 132, 108 and 106 reps, and the deliberately shortened
+flagged in 97, 130, 108 and 106 reps, and the deliberately shortened
 reps were caught. Nearly all of those reps are the developer's own.
 
 In December 2026, leg extension was also tested on six other lifters,
