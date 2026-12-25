@@ -2,7 +2,7 @@
 
 ## Privacy and video policy
 
-Last updated: December 23, 2026.
+Last updated: December 25, 2026.
 
 Caliper is a training app that films your sets and measures your
 reps. This page says exactly what data exists, where it lives, and
@@ -43,15 +43,26 @@ from a backup you already made.
 
 ### What uploads and when
 
-Nothing uploads unless you start it. Four actions send data, and
-each one is yours:
+No video uploads unless you start it. The first three below begin
+with something you choose to do. The fourth, usage events, happens by
+itself from the first time you open the app, and you can switch it
+off:
 
 1. **Analyze a set.** Uploads that set's video, the exercise name, a
-   random install ID generated on your phone, any rep count you
-   typed for that set, and, for exercises with a personal range,
-   your range, which is used only to grade that submission and is
-   never stored on the server. Weight and reps in reserve never
-   leave the phone.
+   random install ID generated on your phone, a mark that the video
+   was filmed in the app, your "Help improve rep counting" choice,
+   any rep count you typed for that set, and, for exercises with a
+   personal range, your range, which is used only to grade that
+   submission and is never stored on the server. Weight and reps in
+   reserve never leave the phone. For exercises with a personal
+   range, once enough analyzed sets are on your phone, the app also
+   sends their measured reps to the server by itself, which works out
+   your range from them and returns it. It does this again after
+   later analyzed sets, to see whether your range has moved, and
+   tries again when you open the app or a result if an earlier try
+   failed. That call carries numbers, the exercise and the camera
+   view, never video and no install ID, and the server keeps nothing
+   from it.
 2. **Set up your range.** For exercises with a personal range, the
    range setup uploads a short placement clip (so the server can
    check the camera angle) and the two assessment videos you record,
@@ -66,15 +77,16 @@ each one is yours:
    your set videos, it is uploaded with the report and kept up to 90
    days, whether or not "Help improve rep counting" is on, so the
    developer can look at what you reported.
-4. **Use the app.** At a few milestones (app opened, set recorded,
+4. **Usage events.** At a few milestones (app opened, set recorded,
    set submitted, result viewed, feedback sent, the range-setup
-   steps, the range-learning moments, and removing a flagged first
-   or last rep) the app sends our server a short named event with
-   the install ID and a timestamp. Events carry names and counts,
-   never video and never your measured numbers. The one exception is
-   the rep-removal event, which carries that one rep's measured
-   number so we can check the remove button is only offered where it
-   should be.
+   steps, the range-learning moments, and removing a rep from a
+   result) the app sends our server a short named event with the
+   install ID and a timestamp. Events carry names and counts, never
+   video and never your measured numbers. The one exception is the
+   rep-removal event, which carries that one rep's measured number so
+   we can see which movements were counted by mistake. To send no
+   events at all, turn off "Share anonymous usage" in Help &
+   settings.
 
 The install ID is random, is not linked to any account (there are
 none), and resets if you delete the app. No third-party analytics or
@@ -136,8 +148,11 @@ video and the other data above are sent to the United States when you
 choose Analyze, run the range setup, or send feedback. Our basis for
 that transfer, and for handling the video at all, is your consent:
 you give it by choosing to upload, after the consent sheet that lists
-what is sent, and you can withdraw it at any time by not analyzing
-further sets and by turning "Help improve rep counting" off. Render
+what that upload carries, and you can withdraw it at any time by not
+analyzing further sets and by turning "Help improve rep counting"
+off. Usage events are sent there too, from the first time you open
+the app and with no consent sheet, until you turn "Share anonymous
+usage" off. Render
 runs the machine and its disk and may keep backup snapshots of that
 disk for up to 7 days, so a deleted file can exist in a snapshot for
 up to 7 more days. That is the only way anyone besides the developer
@@ -159,8 +174,9 @@ Whatever country you are in, you can:
   kept video, and the log lines tied to it.
 - **Ask us to delete it.** See the next section. We honor deletion
   requests without questions.
-- **Withdraw consent.** Turn "Help improve rep counting" off, stop
-  analyzing sets, or delete the app. Nothing uploads without you.
+- **Withdraw consent.** Turn "Help improve rep counting" and "Share
+  anonymous usage" off, stop analyzing sets, or delete the app. No
+  video uploads without you.
 - **Complain.** If you think we have handled your data wrongly, you
   can complain to the data-protection authority where you live. We
   would rather hear from you first, at the address below.
