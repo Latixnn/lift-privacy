@@ -26,6 +26,12 @@ boundary, or Below your range. Other exercises are counted and
 measured without that comparison; the Record screen marks which are
 which.
 
+**The count is wrong.** Open the result and tap "Wrong count?". You
+can take out anything that wasn't a rep, or type how many you did and
+use your own count. Your changes stay on that set, and you can undo
+them. Racking the bar or stepping away in frame is a common cause of
+an extra rep.
+
 **A rep says "Below your range" and I think it was fine.** Open the
 result and tap "Watch set video" to see the set. The usual causes
 are the phone at a different angle or distance from your first sets,
