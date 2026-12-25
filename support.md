@@ -64,8 +64,22 @@ its limits. Four exercises have been through that test so far: squat,
 leg extension, shoulder press and pec deck. No normal rep was wrongly
 flagged in 97, 132, 108 and 106 reps, and the deliberately shortened
 reps were caught. Nearly all of those reps are the developer's own.
-The other exercises are measured and shown, but not compared, until
-they go through the same test. Caliper
+
+In December 2026, leg extension was also tested on six other lifters,
+and it did not reach the marks set beforehand. Comparing the reps
+inside one set, 2 of 221 normal reps were wrongly flagged, and of nine
+shortened reps five were flagged, three were only marked uncertain,
+which the app still counts, and one was read as normal. With a range
+learned from a lifter's own sets, 1 of 279 checks of a normal rep was
+wrong, and shortened reps were caught in 9 of 11 checks, where 90% was
+needed. Nine more reps, all from one lifter, were left out, which
+probably makes these numbers look better than they are. Both wrong
+flags and the rep read as normal are from that same lifter; the three
+uncertain reps and the one wrong check are from three others. Leg
+extension is still compared with your range in the app.
+
+Exercises outside these four are measured and shown, but not compared,
+until they go through the same test. Caliper
 does not assess your technique and does not give personal training
 advice. Each exercise has short general cues you can open before you
 film, and results compare you with your own earlier sets, nothing
