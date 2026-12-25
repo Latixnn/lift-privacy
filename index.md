@@ -41,6 +41,11 @@ if you back up your phone, your set videos are in the backup under
 Apple's terms, and deleting a video in the app does not remove it
 from a backup you already made.
 
+While the camera is on, the app reads the phone's tilt sensor to see
+whether the phone stands upright. If a set was filmed mostly on its
+side, the app marks that set on your phone. The readings and the mark
+are never uploaded.
+
 ### What uploads and when
 
 No video uploads unless you start it. The first three below begin
@@ -77,11 +82,12 @@ off:
    your set videos, it is uploaded with the report and kept up to 90
    days, whether or not "Help improve rep counting" is on, so the
    developer can look at what you reported.
-4. **Usage events.** At a few milestones (app opened, set recorded,
-   set submitted, result viewed, feedback sent, the range-setup
-   steps, the range-learning moments, and removing a rep from a
-   result) the app sends our server a short named event with the
-   install ID and a timestamp. Events carry names and counts, never
+4. **Usage events.** At a few milestones (app opened, welcome
+   finished, camera access refused, set recorded, Analyze tapped, set
+   submitted, upload failed, result viewed, feedback sent, the
+   range-setup steps, the range-learning moments, and removing a rep
+   from a result) the app sends our server a short named event with
+   the install ID and a timestamp. Events carry names and counts, never
    video and never your measured numbers. The one exception is the
    rep-removal event, which carries that one rep's measured number so
    we can see which movements were counted by mistake. To send no
