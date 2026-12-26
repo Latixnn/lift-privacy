@@ -66,10 +66,10 @@ details and how to request deletion.
 Caliper measures movement from video using pose tracking. An
 exercise is compared with your personal range only after its
 measurement has been tested on filmed sets that were not used to set
-its limits. Four exercises have been through that test so far: squat,
-leg extension, shoulder press and pec deck. No normal rep was wrongly
-flagged in 97, 130, 108 and 106 reps, and the deliberately shortened
-reps were caught. Nearly all of those reps are the developer's own.
+its limits. Three exercises are compared today: squat, leg extension
+and pec deck. In that test no normal rep was wrongly flagged in 97,
+130 and 106 reps, and the deliberately shortened reps were caught.
+Nearly all of those reps are the developer's own.
 
 In December 2026, leg extension was also tested on six other lifters,
 and it did not reach the marks set beforehand. Comparing the reps
@@ -84,19 +84,20 @@ flags and the rep read as normal are from that same lifter; the three
 uncertain reps and the one wrong check are from three others. Leg
 extension is still compared with your range in the app.
 
-Shoulder press did not pass the test of its learned range. The test
-used eight of the developer's own sets, filmed on three days: 115
-normal reps and 3 shortened ones. A range was learned from two sets
+Shoulder press passed the first test too, with 108 reps, but it did
+not pass the test of its learned range. That second test used eight of
+the developer's own sets, filmed on three days: 115 normal reps and 3 shortened ones. A range was learned from two sets
 and used on the others, for every pair. A normal rep was read as below
 the range in 167 of 2,415 checks (7%; at most 3% was allowed). Nearly
 all of them came when both sets were from other days than the rep: 165
 of 395 checks. With at least one set from the same day it was 2 of
 2,020. Shortened reps were read as below the range, or as near its
-edge, in 38 of 63 checks (60%; 90% was needed). The app still compares
-shoulder press with your range.
+edge, in 38 of 63 checks (60%; 90% was needed). Shoulder
+press is now measured and not compared. Earlier results keep their
+words.
 
-Exercises outside these four are measured and shown, but not compared,
-until they go through the same test. Caliper
+The other exercises are measured and shown, but not compared, until
+they go through the same test. Caliper
 does not assess your technique and does not give personal training
 advice. Each exercise has short general cues you can open before you
 film, and results compare you with your own earlier sets, nothing
