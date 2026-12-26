@@ -78,6 +78,17 @@ flags and the rep read as normal are from that same lifter; the three
 uncertain reps and the one wrong check are from three others. Leg
 extension is still compared with your range in the app.
 
+Shoulder press did not pass the test of its learned range. The test
+used eight of the developer's own sets, filmed on three days: 115
+normal reps and 3 shortened ones. A range was learned from two sets
+and used on the others, for every pair. A normal rep was read as below
+the range in 167 of 2,415 checks (7%; at most 3% was allowed). Nearly
+all of them came when both sets were from other days than the rep: 165
+of 395 checks. With at least one set from the same day it was 2 of
+2,020. Shortened reps were read as below the range, or as near its
+edge, in 38 of 63 checks (60%; 90% was needed). The app still compares
+shoulder press with your range.
+
 Exercises outside these four are measured and shown, but not compared,
 until they go through the same test. Caliper
 does not assess your technique and does not give personal training
