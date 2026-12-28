@@ -2,7 +2,7 @@
 
 ## Privacy and video policy
 
-Last updated: December 25, 2026.
+Last updated: December 27, 2026.
 
 Caliper is a training app that films your sets and measures your
 reps. This page says exactly what data exists, where it lives, and
