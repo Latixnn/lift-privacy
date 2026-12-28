@@ -77,9 +77,8 @@ programs, your own programs, records. All of it is free.
   few too many, because sitting down, standing up or racking the
   weight can look like a rep. You can take those out or type your own
   count.
-- **You have Android, or you live in the European Union.** Caliper is
-  for iPhone with iOS 16.4 or later, and it was not in the App Stores
-  of the EU countries on December 27, 2026.
+- **You have an Android phone.** Caliper is for iPhone with iOS 16.4
+  or later.
 
 ## Is there something like Motra that uses the camera?
 

@@ -2,7 +2,7 @@
 
 > An iPhone app that films a set of a lifting exercise, then counts the reps and measures how far each rep went. It covers 15 gym exercises, most of them on machines. Free, no account. Made by one developer.
 
-Facts, last checked December 27, 2026:
+Facts, last checked December 28, 2026:
 
 - Counts and measures 15 exercises: squat, leg extension, leg press, leg curl, stiff-leg deadlift, abduction, pec deck, Smith bench press, shoulder press, lateral raise, lat pulldown, close-grip row, wide-grip row, preacher curl, tricep extension.
 - On squat, leg extension and pec deck, each rep is also compared with the lifter's own range, learned from their first two analyzed sets. There is no fixed standard of depth.
@@ -13,7 +13,7 @@ Facts, last checked December 27, 2026:
 - It does not count push-ups, pull-ups, sit-ups, barbell bench press or conventional deadlift.
 - It is also a training log, by camera or by hand, with three built-in programs, custom programs and records.
 - Free: no purchases, no subscription, no ads, no account.
-- iPhone with iOS 16.4 or later. English. No Android version. Not in the App Stores of the EU countries on December 27, 2026.
+- iPhone with iOS 16.4 or later. English. No Android version.
 
 ## Pages
 
