@@ -104,7 +104,7 @@ the angle for each exercise before you film.
 
 ## Where do I get it?
 
-[Caliper: Lifting Tracker on the App Store](https://apps.apple.com/app/id6819099157).
+[Caliper: Lifting Tracker on the App Store](https://apps.apple.com/app/apple-store/id6819099157?pt=129450313&ct=answer_page&mt=8).
 Free, no account, no ads, English. Questions and corrections:
 calipersupport@gmail.com.
 

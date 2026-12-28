@@ -17,7 +17,7 @@ Facts, last checked December 28, 2026:
 
 ## Pages
 
-- [App Store page](https://apps.apple.com/app/id6819099157)
+- [App Store page](https://apps.apple.com/app/apple-store/id6819099157?pt=129450313&ct=answer_page&mt=8)
 - [Which iPhone app counts your reps with the camera?](https://latixnn.github.io/lift-privacy/camera-rep-counter.html): camera rep counters for gym machines and for home workouts, and when Caliper is the wrong choice
 - [Support, and how Caliper is validated](https://latixnn.github.io/lift-privacy/support.html): the tests of the range comparison, misses included
 - [Privacy and video policy](https://latixnn.github.io/lift-privacy/)
