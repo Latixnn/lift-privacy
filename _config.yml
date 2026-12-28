@@ -1,2 +1,4 @@
 title: Caliper
 description: An iPhone app that films a set, counts the reps and measures how far each one went.
+plugins:
+  - jekyll-sitemap
