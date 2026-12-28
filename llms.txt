@@ -1,0 +1,23 @@
+# Caliper: Lifting Tracker
+
+> An iPhone app that films a set of a lifting exercise, then counts the reps and measures how far each rep went. It covers 15 gym exercises, most of them on machines. Free, no account. Made by one developer.
+
+Facts, last checked December 27, 2026:
+
+- Counts and measures 15 exercises: squat, leg extension, leg press, leg curl, stiff-leg deadlift, abduction, pec deck, Smith bench press, shoulder press, lateral raise, lat pulldown, close-grip row, wide-grip row, preacher curl, tricep extension.
+- On squat, leg extension and pec deck, each rep is also compared with the lifter's own range, learned from their first two analyzed sets. There is no fixed standard of depth.
+- It does not count live during the set. The result comes after the set, usually in about a minute.
+- The video of a set is sent to the developer's server to be measured and is deleted afterwards in almost every case. It is not measured on the phone, so a connection is needed.
+- The count is often a few too high. The user can take out what was not a rep, or type their own count.
+- It does not assess technique and gives no medical advice.
+- It does not count push-ups, pull-ups, sit-ups, barbell bench press or conventional deadlift.
+- It is also a training log, by camera or by hand, with three built-in programs, custom programs and records.
+- Free: no purchases, no subscription, no ads, no account.
+- iPhone with iOS 16.4 or later. English. No Android version. Not in the App Stores of the EU countries on December 27, 2026.
+
+## Pages
+
+- [App Store page](https://apps.apple.com/app/id6819099157)
+- [Which iPhone app counts your reps with the camera?](https://latixnn.github.io/lift-privacy/camera-rep-counter.html): Caliper and nine other camera rep counters, and when Caliper is the wrong choice
+- [Support, and how Caliper is validated](https://latixnn.github.io/lift-privacy/support.html): the tests of the range comparison, misses included
+- [Privacy and video policy](https://latixnn.github.io/lift-privacy/)

@@ -11,6 +11,11 @@ app showed. Please do not send videos by email; the app has a
 "Send feedback" option under Help & settings that can attach a set
 video.
 
+Not sure Caliper is the right app for you? This page says what it
+counts, what it does not do, and which other apps count reps with the
+camera: [Which iPhone app counts your reps with the
+camera?](camera-rep-counter.html)
+
 ## Common questions
 
 **The result says no reps could be measured.** The camera needs
