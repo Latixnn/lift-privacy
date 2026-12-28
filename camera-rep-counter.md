@@ -7,8 +7,8 @@ description: Camera rep counters for home workouts and for gym machines, by what
 
 **Short answer.** For bodyweight workouts at home, counted live while
 you move, there are many: Luvu, GymSplat, MyRepsCount, Buzzend and
-others. For gym machines there are few. We found four whose App Store
-page names machines: CalmArms, binafit, FitLens and Caliper.
+others. For gym machines there are few. We found four: CalmArms,
+binafit, FitLens and Caliper.
 
 This page is written by the maker of Caliper, so read it with that in
 mind. What it says about other apps comes from their own US App Store
