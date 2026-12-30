@@ -2,7 +2,7 @@
 
 ## Privacy and video policy
 
-Last updated: December 27, 2026.
+Last updated: December 30, 2026.
 
 Caliper is a training app that films your sets and measures your
 reps. This page says exactly what data exists, where it lives, and
@@ -20,7 +20,7 @@ the bottom. We call that person "the developer" below.
 - Your videos live on your phone. Recording happens in the app, the
   files stay in the app's storage, and the only way a video is ever
   deleted is you deleting it.
-- A video leaves your phone only when you choose Analyze on a set,
+- We get a video only when you choose Analyze on a set,
   run the range setup, or attach a set video to feedback. For Analyze
   and the range setup, the server measures the video, sends the
   results back to your phone, and deletes the video after analysis in
@@ -28,6 +28,10 @@ the bottom. We call that person "the developer" below.
   attached to feedback is kept up to 90 days.
 - No accounts. There is no sign-up, no profile, and no advertising
   or analytics SDKs in the app.
+- "Share video", in the window that plays a set, opens the iPhone's own
+  share sheet. What you pick there (Photos, a message, another app) gets
+  the video straight from your phone. It does not pass through our
+  server, and we do not learn that you did it.
 - We never sell your videos or results, and we never share or show
   them to anyone. The one party that holds them besides us is the
   company we rent the server from, described under "Where the server
@@ -148,8 +152,8 @@ months.
 ### Where the server is
 
 Our analysis server is a computer we rent from Render, Inc., in
-Oregon, United States. Everything that leaves your phone goes there
-and nowhere else. If you use Caliper outside the United States, your
+Oregon, United States. Everything the app sends us goes there and
+nowhere else. If you use Caliper outside the United States, your
 video and the other data above are sent to the United States when you
 choose Analyze, run the range setup, or send feedback. Our basis for
 that transfer, and for handling the video at all, is your consent:
@@ -191,7 +195,8 @@ Whatever country you are in, you can:
 
 - **On your phone:** delete a video (the training record stays),
   delete a set and its results, or delete the app, which removes
-  every video, result and range on the phone.
+  every video, result and range it keeps on the phone. A copy you
+  saved or sent with Share video stays where you put it.
 - **On the server:** in almost every case there is nothing to
   delete, because videos are removed after analysis. To be sure,
   open Help & settings and tap "Ask to delete reviewed videos", or
