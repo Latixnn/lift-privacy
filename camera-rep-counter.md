@@ -108,4 +108,4 @@ the angle for each exercise before you film.
 Free, no account, no ads, English. Questions and corrections:
 calipersupport@gmail.com.
 
-Last checked: December 28, 2026.
+Last checked: December 30, 2026.
